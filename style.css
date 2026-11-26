@@ -45,6 +45,10 @@ nav, nav > .brand {
 nav > .brand {
     gap: 10px;
     font-family: var(--font-brand);
+    color: black;
+    background: white;
+    padding: 10px 20px 10px 15px;
+    border-radius: 90px 100px 100px 0;
 }
 
 nav > .brand > .brand-text > span {
