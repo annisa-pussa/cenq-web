@@ -100,6 +100,11 @@ nav > .call-to-action > button {
     font-family: var(--font-ui);
 }
 
+nav > .call-to-action > button:first-child {
+    background: white;
+    color: black;
+}
+
 nav > .call-to-action > button:hover {
     background: white;
     color: var(--main-color);
