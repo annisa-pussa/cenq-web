@@ -32,8 +32,7 @@ body {
     margin: 1.2% 0;
 }
 
-main > section > h1,
-main > section:nth-child(6) h1 {
+main > section > h1, main > section:nth-child(6) h1 {
     background-image: linear-gradient(to bottom, #004619, #02511f, #055c25, #08672b, #0c7231);
     padding: 0.25em 1em;
     border-radius: 100px;
@@ -289,12 +288,20 @@ main > section:nth-child(6) > .container {
     flex: 1 1 400px;
 }
 
+main > section:nth-child(6) > .container > .container {
+    border: 2px dashed;
+    padding: 0;
+    border-radius: 25px;
+    padding-right: 1.5em;
+    display: inline-block;
+}
+
 main > section:nth-child(6) h1, main > section:nth-child(5) h2 {
     font-family: var(--font-title);
     text-transform: uppercase;
 }
 
-main > section:nth-child(6) > .container > ul > li {
+main > section:nth-child(6) > .container > .container > ul > li {
     text-transform: uppercase;
 }
 
@@ -372,7 +379,7 @@ main > section:nth-child(8) > .container > h1 {
     text-align: center;
 }
 
-main > section:nth-child(8) > .container > .container{
+main > section:nth-child(8) > .container > .container {
     padding: 0.25em 0.5em;
     outline: 2px dashed;
     border-radius: 25px;
