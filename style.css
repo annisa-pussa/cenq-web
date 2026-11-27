@@ -286,6 +286,9 @@ main > section:nth-child(5) > .big-container > .container > .grid > img {
 
 main > section:nth-child(6) > .container {
     flex: 1 1 400px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
 }
 
 main > section:nth-child(6) > .container > .container {
