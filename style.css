@@ -223,6 +223,7 @@ main > section:nth-child(4) > .big-container > .container {
     flex-direction: column;
     justify-content: center;
     align-items: center;
+    border: 2px dashed;
 }
 
 main > section:nth-child(4) > .big-container > .container > svg {
