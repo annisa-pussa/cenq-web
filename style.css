@@ -216,7 +216,6 @@ main > section:nth-child(4) > h1 {
 }
 
 main > section:nth-child(4) > .big-container > .container {
-    background: var(--secondary-color);
     padding: 10px 20px;
     border-radius: 15px;
     max-width: 500px;
