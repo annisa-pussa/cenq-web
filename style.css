@@ -380,8 +380,6 @@ main > section:nth-child(7) > .container > h1 {
 
 main > section:nth-child(7) > .container > .container {
     padding: 0.25em 0.5em;
-    outline: 2px dashed;
-    border-radius: 25px;
 }
 
 main > section:nth-child(8) {
@@ -408,8 +406,6 @@ main > section:nth-child(8) > .container > h1 {
 
 main > section:nth-child(8) > .container > .container {
     padding: 0.25em 0.5em;
-    outline: 2px dashed;
-    border-radius: 25px;
 }
 
 footer {
