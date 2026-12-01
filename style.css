@@ -230,7 +230,12 @@ main > section:nth-child(4) > .big-container > .container {
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    border: 2px dashed;
+    background: rgba(255, 255, 255, 0.13);
+    border-radius: 16px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(7px);
+    -webkit-backdrop-filter: blur(7px);
+    border: 1px solid rgba(255, 255, 255, 0.80);
 }
 
 main > section:nth-child(4) > .big-container > .container > svg {
