@@ -311,11 +311,16 @@ main > section:nth-child(6) > .container {
 }
 
 main > section:nth-child(6) > .container > .container {
-    border: 2px dashed;
     padding: 0;
     border-radius: 25px;
     padding-right: 1.5em;
     display: inline-block;
+    background: rgba(255, 255, 255, 0.13);
+    border-radius: 16px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(7px);
+    -webkit-backdrop-filter: blur(7px);
+    border: 1px solid rgba(255, 255, 255, 0.50);
 }
 
 main > section:nth-child(6) h1, main > section:nth-child(5) h2 {
