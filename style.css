@@ -263,7 +263,7 @@ main > section:nth-child(5) > .big-container {
 
 main > section:nth-child(5) > .big-container > .container {
     flex: 1 1 400px;
-    padding: 1em 1em 1em 1em;
+    padding: 0 1em 1em 1em;
     outline: 2px dashed;
     border-radius: 25px;
 }
