@@ -49,6 +49,7 @@ main > section > h1, main > section:nth-child(6) h1 {
 
 nav {
     margin: 0 4%;
+    z-index: 1;
 }
 
 nav, nav > .brand {
