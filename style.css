@@ -89,10 +89,6 @@ nav > .brand > .brand-text > span:last-child {
     font-style: italic;
 }
 
-nav > .menu > ul > li > a {
-    color: white;
-}
-
 nav > .menu > ul {
     display: flex;
     gap: 3em;
