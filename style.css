@@ -118,8 +118,6 @@ nav > .menu > ul > li:active {
 }
 
 nav > .call-to-action > button {
-    border: 2px solid white;
-    background: none;
     color: white;
     transition: background 0.5s linear, color 0.2s linear;
     padding: 8px 25px;
@@ -127,6 +125,12 @@ nav > .call-to-action > button {
     border-radius: 10px;
     cursor: pointer;
     font-family: var(--font-ui);
+        background: rgba(255, 255, 255, 0.13);
+    border-radius: 16px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(7px);
+    -webkit-backdrop-filter: blur(7px);
+    border: 1px solid rgba(255, 255, 255, 0.50);
 }
 
 nav > .call-to-action > button:first-child {
