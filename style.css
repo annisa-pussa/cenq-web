@@ -119,7 +119,7 @@ nav > .menu > ul > li:active {
     opacity: 50%;
 }
 
-nav > .call-to-action > button {
+main > section > .txt > .call-to-action > button {
     color: white;
     transition: background 0.5s linear, color 0.2s linear;
     font-weight: bold;
@@ -135,28 +135,27 @@ nav > .call-to-action > button {
     font-size: 16px;
 }
 
-nav > .call-to-action > button:first-child {
+main > section > .txt > .call-to-action > button:first-child {
     background: white;
     color: black;
 }
 
-nav > .call-to-action > button:first-child:hover {
+main > section > .txt > .call-to-action > button:first-child:hover {
     transform: scale(1.05);
     color: black;
     box-shadow: 0 0 16px -5px rgba(255, 255, 255, 0.81);
 }
 
-nav > .call-to-action > button:hover {
+main > section > .txt > .call-to-action > button:hover {
     background: white;
     color: var(--main-color);
 }
 
-nav > .call-to-action > button:active {
+main > section > .txt > .call-to-action > button:active {
     position: relative;
     top: 1px;
 }
 
-/* MAIN */
 main > section:first-child {
     display: flex;
     justify-content: center;
