@@ -181,8 +181,6 @@ main > section:first-child > .txt > h2 {
 }
 
 main > section:first-child > img {
-    border: 2px dashed white;
-    border-radius: 100%;
     padding: 10px;
 }
 
