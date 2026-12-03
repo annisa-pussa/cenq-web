@@ -418,6 +418,10 @@ main > section:nth-child(8) > .container > .grid > img {
     border-radius: 5px;
 }
 
+main > section:nth-child(8) > .container:last-child {
+    width: 60%;
+}
+
 footer {
     display: flex;
     justify-content: center;
