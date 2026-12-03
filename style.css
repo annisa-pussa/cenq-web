@@ -140,6 +140,12 @@ nav > .call-to-action > button:first-child {
     color: black;
 }
 
+nav > .call-to-action > button:first-child:hover {
+    transform: scale(1.05);
+    color: black;
+    box-shadow: 0 0 16px -5px rgba(255, 255, 255, 0.81);
+}
+
 nav > .call-to-action > button:hover {
     background: white;
     color: var(--main-color);
