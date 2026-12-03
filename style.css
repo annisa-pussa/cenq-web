@@ -92,14 +92,24 @@ nav > .brand > .brand-text > span:last-child {
 
 nav > .menu {
     background: white;
-    border-radius: 25px
+    border-radius: 25px;
 }
 
-nav > .menu > ul > li > a {
+nav > .menu:last-child {
+    padding: 13px 25px;
+}
+
+nav > .menu:last-child a {
+    display: flex;
+    align-items: center;
+    gap: 2px;
+}
+
+nav > .menu a {
     color: black;
-    font-family: var(--font-footer);
     font-weight: bold;
     text-decoration: none;
+    font-family: var(--font-footer);
 }
 
 nav > .menu > ul {
