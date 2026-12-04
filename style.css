@@ -164,15 +164,9 @@ main > section > .txt > .call-to-action > button:first-child {
     color: black;
 }
 
-main > section > .txt > .call-to-action > button:first-child:hover {
-    transform: scale(1.05);
-    color: black;
-    box-shadow: 0 0 16px -5px rgba(255, 255, 255, 0.81);
-}
-
 main > section > .txt > .call-to-action > button:hover {
+    color: black;
     background: white;
-    color: var(--main-color);
 }
 
 main > section > .txt > .call-to-action > button:active {
