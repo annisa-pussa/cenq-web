@@ -140,7 +140,7 @@ main > section > .txt > .call-to-action > button {
     backdrop-filter: blur(7px);
     -webkit-backdrop-filter: blur(7px);
     border: 1px solid rgba(255, 255, 255, 0.50);
-    padding: 12px 35px;
+    padding: 12px 50px;
     border-radius: 25px;
     font-size: 16px;
 }
