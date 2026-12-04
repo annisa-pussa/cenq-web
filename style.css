@@ -224,8 +224,7 @@ main > section:nth-child(2) > .container:first-child > h1.title {
 }
 
 main > section:nth-child(2) > .container:first-child > p {
-    font-size: 23px;
-    font-style: italic;
+    font-size: 20px;
 }
 
 main > section:nth-child(2) > .container:last-child > p {
