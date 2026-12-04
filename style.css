@@ -129,6 +129,12 @@ nav > .menu > ul > li:active {
     opacity: 50%;
 }
 
+main > section > .txt > .call-to-action{
+    display: flex;
+    justify-content: center;
+    gap: 0.5em;
+}
+
 main > section > .txt > .call-to-action > button {
     color: white;
     transition: background 0.5s linear, color 0.2s linear;
@@ -143,6 +149,9 @@ main > section > .txt > .call-to-action > button {
     padding: 12px 50px;
     border-radius: 25px;
     font-size: 16px;
+    display: flex;
+    align-items: center;
+    gap: 2px;
 }
 
 main > section > .txt > .call-to-action > button:first-child {
