@@ -227,7 +227,7 @@ main > section:nth-child(2) > .container:first-child > p {
 }
 
 main > section:nth-child(2) > .container:last-child > p {
-    font-size: 16px;
+    font-size: 20px;
     font-style: italic;
 }
 
